@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interact Club Lucky Draw</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:linear-gradient(135deg,#0066cc,#00bcd4);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    color:white;
+    text-align:center;
+}
+.card{
+    background:white;
+    color:#333;
+    padding:40px;
+    border-radius:20px;
+    width:90%;
+    max-width:450px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+button{
+    margin-top:20px;
+    padding:15px 35px;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    background:#007bff;
+    color:white;
+    cursor:pointer;
+}
+button:hover{
+    background:#0056b3;
+}
+#result{
+    margin-top:25px;
+    font-size:22px;
+    font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+<h1>🎉 Interact Club Lucky Draw 🎉</h1>
+
+<p>Press the button below to reveal your result.</p>
+
+<button onclick="draw()">TRY MY LUCK 🍀</button>
+
+<div id="result"></div>
+
+</div>
+
+<script>
+
+function draw(){
+document.getElementById("result").innerHTML="⏳ Checking your luck...";
+
+setTimeout(function(){
+
+document.getElementById("result").innerHTML=
+"🎉 Website created successfully!<br><br>The lucky draw system will be connected in the next step.";
+
+},2000);
+
+}
+
+</script>
+
+</body>
+</html>
